@@ -1,0 +1,53 @@
+{
+ "id": "w277",
+ "repo": "ikkyusojun-geju",
+ "repository": "https://github.com/boku-kai/ikkyusojun-geju",
+ "title": "一休宗純 偈頌",
+ "writer": "一休宗純",
+ "script": "",
+ "era": "室町",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Geju_(Buddhist_verse)_by_Ikkyu_Sojun_(1394-1481),_Muromachi_period,_15th_century,_ink_on_paper_-_Tokyo_National_Museum_-_DSC05844.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Geju_%28Buddhist_verse%29_by_Ikkyu_Sojun_%281394-1481%29%2C_Muromachi_period%2C_15th_century%2C_ink_on_paper_-_Tokyo_National_Museum_-_DSC05844.JPG",
+   "width": 5472,
+   "height": 3648,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Exhibit in the Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:53:35"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w277",
+   "title": "一休宗純 偈頌 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Geju_(Buddhist_verse)_by_Ikkyu_Sojun_(1394-1481)%2C_Muromachi_period%2C_15th_century%2C_ink_on_paper_-_Tokyo_National_Museum_-_DSC05844.JPG",
+   "credit": "Wikimedia Commons 「Geju (Buddhist verse) by Ikkyu Sojun (1394-1481), Muromachi period, 15th century, ink on paper - Tokyo National Museum - DSC05844.JPG」 Daderot / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w277/images/001.jpg",
+     "thumb": "books/cm-w277/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 5472,
+     "height": 3648,
+     "rect": [
+      412,
+      372,
+      4650,
+      2980
+     ]
+    }
+   ]
+  }
+ ]
+}
